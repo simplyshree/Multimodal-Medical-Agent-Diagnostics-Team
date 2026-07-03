@@ -1,0 +1,17 @@
+# Install core dependencies
+langgraph 
+langchain-core 
+langchain-community 
+ollama 
+pillow 
+ragas 
+pandas 
+matplotlib
+langchain 
+langchain-text-splitters
+chromadb 
+pypdf 
+sentence-transformers
+langchain-chroma
+langchain-huggingface 
+langchain-ollama
